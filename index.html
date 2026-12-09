@@ -60,6 +60,10 @@
   .card { background: var(--card); border: 1px solid var(--line); border-radius: 18px; padding: 18px; }
   .card h3 { margin: 0 0 4px; font-size: 16px; }
   .card p { margin: 0; color: var(--muted); font-size: 15px; }
+  .apps { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 12px; }
+  .app { display: flex; gap: 14px; align-items: center; color: inherit; text-decoration: none; }
+  .app img { width: 52px; height: 52px; border-radius: 12px; flex: none; }
+  .app:hover h3 { color: var(--primary); }
   .links { display: flex; flex-wrap: wrap; gap: 8px 20px; }
   .links a { color: var(--primary); font-weight: 600; text-decoration: none; }
   .links a:hover { text-decoration: underline; }
@@ -86,6 +90,13 @@
     <div class="card"><h3>Game modes</h3><p>Survival, Time Attack, Sign Sprint, a daily challenge and a weekly league.</p></div>
     <div class="card"><h3>Road signs and law</h3><p>Every road sign explained, plus the full searchable Road Traffic Law.</p></div>
     <div class="card"><h3>Works offline</h3><p>Study anywhere. Light and dark themes, dyslexia-friendly font.</p></div>
+  </div>
+
+  <h2>More apps from AzCrew</h2>
+  <div class="apps">
+    <a class="card app" href="weekly/home.html"><img src="weekly/icon.png" alt=""><div><h3>Weekly</h3><p>Your whole week on one calm screen, with reminders.</p></div></a>
+    <a class="card app" href="soz-oyunu/home.html"><img src="soz-oyunu/icon.png" alt=""><div><h3>Söz oyunu</h3><p>Six word games in Azerbaijani, with a new word every day.</p></div></a>
+    <a class="card app" href="traffic-azerbaijan/home.html"><img src="traffic-azerbaijan/icon.png" alt=""><div><h3>Traffic Azerbaijan</h3><p>A puzzle game that teaches Azerbaijan's traffic rules.</p></div></a>
   </div>
 
   <h2>Help</h2>

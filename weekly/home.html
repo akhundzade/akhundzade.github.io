@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Weekly — planner and reminders</title>
+<meta name="description" content="Weekly shows your whole week on one calm screen: today first, then the six days ahead. Pinned repeating tasks, reminders and a home-screen widget, with no account and no ads.">
+<link rel="icon" href="icon.png">
+<link rel="apple-touch-icon" href="icon.png">
+<style>
+  :root {
+    --bg: #F4F6FA;
+    --card: #FFFFFF;
+    --text: #12161F;
+    --muted: #5A6475;
+    --primary: #2F6FE0;
+    --hero-a: #3D8EF0;
+    --hero-b: #5B4FD6;
+    --line: #E3E8F0;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #0E1117;
+      --card: #171B24;
+      --text: #EEF1F6;
+      --muted: #9AA4B5;
+      --primary: #6EA4F5;
+      --hero-a: #2D6CC4;
+      --hero-b: #41399F;
+      --line: #262C38;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font: 16px/1.55 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  }
+  main { max-width: 760px; margin: 0 auto; padding: 32px 16px 48px; }
+  .hero {
+    background: linear-gradient(135deg, var(--hero-a), var(--hero-b));
+    color: #FFFFFF;
+    border-radius: 28px;
+    padding: 36px 28px;
+    text-align: center;
+  }
+  .hero img { width: 96px; height: 96px; border-radius: 22px; box-shadow: 0 8px 24px rgba(0,0,0,.25); }
+  .hero h1 { margin: 18px 0 6px; font-size: 32px; letter-spacing: -0.5px; }
+  .hero p { margin: 0 auto; max-width: 520px; opacity: .92; font-size: 17px; }
+  .stores { display: flex; flex-wrap: wrap; gap: 12px; justify-content: center; margin-top: 24px; }
+  .store {
+    display: inline-flex; align-items: center; justify-content: center;
+    min-width: 190px; padding: 12px 20px; border-radius: 14px;
+    font-weight: 600; text-decoration: none;
+  }
+  .store.live { background: #fff; color: #12161F; }
+  h2 { font-size: 20px; margin: 36px 0 12px; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 12px; }
+  .card { background: var(--card); border: 1px solid var(--line); border-radius: 18px; padding: 18px; }
+  .card h3 { margin: 0 0 4px; font-size: 16px; }
+  .card p { margin: 0; color: var(--muted); font-size: 15px; }
+  .apps { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 12px; }
+  .app { display: flex; gap: 14px; align-items: center; color: inherit; text-decoration: none; }
+  .app img { width: 52px; height: 52px; border-radius: 12px; flex: none; }
+  .app:hover h3 { color: var(--primary); }
+  .links { display: flex; flex-wrap: wrap; gap: 8px 20px; }
+  .links a { color: var(--primary); font-weight: 600; text-decoration: none; }
+  .links a:hover { text-decoration: underline; }
+  footer { margin-top: 36px; padding-top: 20px; border-top: 1px solid var(--line); color: var(--muted); font-size: 14px; }
+</style>
+</head>
+<body>
+<main>
+  <section class="hero">
+    <img src="icon.png" alt="Weekly app icon">
+    <h1>Weekly</h1>
+    <p>Your whole week on one calm screen: today first, then the six days ahead.</p>
+    <div class="stores">
+      <a class="store live" href="https://play.google.com/store/apps/details?id=azcrew.weeklyplanner">Get it on Google Play</a>
+      <a class="store live" href="https://apps.apple.com/app/weekly-planner-reminders/id6840880367">Download on the App Store</a>
+    </div>
+  </section>
+
+  <h2>What's inside</h2>
+  <div class="grid">
+    <div class="card"><h3>Plan the week</h3><p>Today and the next six days always in view, with a progress ring on every day.</p></div>
+    <div class="card"><h3>Pin what repeats</h3><p>Pinned tasks come back on their own: every few days, on chosen weekdays, or once a month.</p></div>
+    <div class="card"><h3>Never miss a time</h3><p>Reminders at the task's time or up to a day before, even when the app is closed.</p></div>
+    <div class="card"><h3>Overdue, handled</h3><p>Overdue tasks gather in one place, and Move to Today brings them all forward.</p></div>
+    <div class="card"><h3>Made to feel good</h3><p>Ten task colours, light and dark themes, haptics and a little confetti when a day is done.</p></div>
+    <div class="card"><h3>Yours, on your phone</h3><p>No account and no ads, a home-screen widget, and English, Azerbaijani and Russian.</p></div>
+  </div>
+
+  <h2>More apps from AzCrew</h2>
+  <div class="apps">
+    <a class="card app" href="../"><img src="../icon.png" alt=""><div><h3>DYP Imtahan</h3><p>Everything you need to pass Azerbaijan's driving theory exam.</p></div></a>
+    <a class="card app" href="../soz-oyunu/home.html"><img src="../soz-oyunu/icon.png" alt=""><div><h3>Söz oyunu</h3><p>Six word games in Azerbaijani, with a new word every day.</p></div></a>
+    <a class="card app" href="../traffic-azerbaijan/home.html"><img src="../traffic-azerbaijan/icon.png" alt=""><div><h3>Traffic Azerbaijan</h3><p>A puzzle game that teaches Azerbaijan's traffic rules.</p></div></a>
+  </div>
+
+  <h2>Help</h2>
+  <div class="links">
+    <a href="./">Support</a>
+    <a href="privacy.html">Privacy policy</a>
+    <a href="mailto:aliakhundzade@gmail.com">aliakhundzade@gmail.com</a>
+  </div>
+
+  <footer>
+    © 2026 AzCrew.
+  </footer>
+</main>
+</body>
+</html>

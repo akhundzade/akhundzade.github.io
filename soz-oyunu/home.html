@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Söz oyunu — six word games in Azerbaijani</title>
+<meta name="description" content="Söz oyunu brings six word games in Azerbaijani together: a new word every day, hundreds of levels, and photographs of Azerbaijan to unlock.">
+<link rel="icon" href="icon.png">
+<link rel="apple-touch-icon" href="icon.png">
+<style>
+  :root {
+    --bg: #F4F6FA;
+    --card: #FFFFFF;
+    --text: #12161F;
+    --muted: #5A6475;
+    --primary: #1D6A73;
+    --hero-a: #23707A;
+    --hero-b: #12464D;
+    --line: #E3E8F0;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #0E1117;
+      --card: #171B24;
+      --text: #EEF1F6;
+      --muted: #9AA4B5;
+      --primary: #F2B544;
+      --hero-a: #1D5F67;
+      --hero-b: #0C363B;
+      --line: #262C38;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font: 16px/1.55 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  }
+  main { max-width: 760px; margin: 0 auto; padding: 32px 16px 48px; }
+  .hero {
+    background: linear-gradient(135deg, var(--hero-a), var(--hero-b));
+    color: #FFFFFF;
+    border-radius: 28px;
+    padding: 36px 28px;
+    text-align: center;
+  }
+  .hero img { width: 96px; height: 96px; border-radius: 22px; box-shadow: 0 8px 24px rgba(0,0,0,.25); }
+  .hero h1 { margin: 18px 0 6px; font-size: 32px; letter-spacing: -0.5px; }
+  .hero p { margin: 0 auto; max-width: 520px; opacity: .92; font-size: 17px; }
+  .stores { display: flex; flex-wrap: wrap; gap: 12px; justify-content: center; margin-top: 24px; }
+  .store {
+    display: inline-flex; align-items: center; justify-content: center;
+    min-width: 190px; padding: 12px 20px; border-radius: 14px;
+    font-weight: 600; text-decoration: none;
+  }
+  .store.live { background: #fff; color: #12161F; }
+  h2 { font-size: 20px; margin: 36px 0 12px; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 12px; }
+  .card { background: var(--card); border: 1px solid var(--line); border-radius: 18px; padding: 18px; }
+  .card h3 { margin: 0 0 4px; font-size: 16px; }
+  .card p { margin: 0; color: var(--muted); font-size: 15px; }
+  .apps { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 12px; }
+  .app { display: flex; gap: 14px; align-items: center; color: inherit; text-decoration: none; }
+  .app img { width: 52px; height: 52px; border-radius: 12px; flex: none; }
+  .app:hover h3 { color: var(--primary); }
+  .links { display: flex; flex-wrap: wrap; gap: 8px 20px; }
+  .links a { color: var(--primary); font-weight: 600; text-decoration: none; }
+  .links a:hover { text-decoration: underline; }
+  footer { margin-top: 36px; padding-top: 20px; border-top: 1px solid var(--line); color: var(--muted); font-size: 14px; }
+</style>
+</head>
+<body>
+<main>
+  <section class="hero">
+    <img src="icon.png" alt="Söz oyunu app icon">
+    <h1>Söz oyunu</h1>
+    <p>Six word games in Azerbaijani: a new word every day, hundreds of levels, and photographs of Azerbaijan to unlock.</p>
+    <div class="stores">
+      <a class="store live" href="https://play.google.com/store/apps/details?id=azcrew.wordgame">Get it on Google Play</a>
+      <a class="store live" href="https://apps.apple.com/app/s%C3%B6z-oyunu/id6840875234">Download on the App Store</a>
+    </div>
+  </section>
+
+  <h2>What's inside</h2>
+  <div class="grid">
+    <div class="card"><h3>Six modes</h3><p>Word of the day, the daily letter grid, Wheel, Find, Word grid and Crossword duel.</p></div>
+    <div class="card"><h3>A new word every day</h3><p>Find the same hidden word as everyone else in six tries.</p></div>
+    <div class="card"><h3>Hundreds of levels</h3><p>300 Wheel, 200 Find, 300 Word grid and 100 Crossword duel levels.</p></div>
+    <div class="card"><h3>Photographs of Azerbaijan</h3><p>Levels earn points that unlock 19 places, from the Maiden Tower to Göygöl, as backgrounds.</p></div>
+    <div class="card"><h3>A little every day</h3><p>Streaks, daily tasks, a daily gift, and results you can share without giving the word away.</p></div>
+    <div class="card"><h3>Play your way</h3><p>Works offline with no sign-up. Ads only when you ask for a hint. iPhone and iPad.</p></div>
+  </div>
+
+  <h2>More apps from AzCrew</h2>
+  <div class="apps">
+    <a class="card app" href="../"><img src="../icon.png" alt=""><div><h3>DYP Imtahan</h3><p>Everything you need to pass Azerbaijan's driving theory exam.</p></div></a>
+    <a class="card app" href="../weekly/home.html"><img src="../weekly/icon.png" alt=""><div><h3>Weekly</h3><p>Your whole week on one calm screen, with reminders.</p></div></a>
+    <a class="card app" href="../traffic-azerbaijan/home.html"><img src="../traffic-azerbaijan/icon.png" alt=""><div><h3>Traffic Azerbaijan</h3><p>A puzzle game that teaches Azerbaijan's traffic rules.</p></div></a>
+  </div>
+
+  <h2>Help</h2>
+  <div class="links">
+    <a href="./">Support</a>
+    <a href="privacy.html">Privacy policy</a>
+    <a href="mailto:aliakhundzade@gmail.com">aliakhundzade@gmail.com</a>
+  </div>
+
+  <footer>
+    © 2026 AzCrew. The gallery's photographs come from Wikimedia Commons; each photographer and licence is named under the picture in the game.
+  </footer>
+</main>
+</body>
+</html>
