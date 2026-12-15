@@ -1,0 +1,10 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["3Y76LDXFK2.app.azcrew.numup"],
+        "components": [{ "/": "/numup/c" }]
+      }
+    ]
+  }
+}
