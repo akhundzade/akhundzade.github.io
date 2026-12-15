@@ -1,0 +1,10 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "app.azcrew.numup",
+      "sha256_cert_fingerprints": ["33:D4:50:3F:DF:A7:FD:CB:5B:87:0C:20:9E:F9:54:79:94:42:1B:E8:B8:11:7C:6F:9A:A7:76:41:D1:32:5E:1F"]
+    }
+  }
+]
