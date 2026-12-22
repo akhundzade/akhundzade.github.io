@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Baby PlayBook — games for your baby's first two years</title>
+<meta name="description" content="Baby PlayBook shows parents exactly what to play with their baby today: 143 short games from birth to age two, matched to age and skills, with sources.">
+<link rel="icon" href="icon.png">
+<link rel="apple-touch-icon" href="icon.png">
+<style>
+  :root {
+    --bg: #F4F6FA;
+    --card: #FFFFFF;
+    --text: #12161F;
+    --muted: #5A6475;
+    --primary: #B8482A;
+    --hero-a: #C4522F;
+    --hero-b: #8F3216;
+    --line: #E3E8F0;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #0E1117;
+      --card: #171B24;
+      --text: #EEF1F6;
+      --muted: #9AA4B5;
+      --primary: #FFB59E;
+      --hero-a: #A8432A;
+      --hero-b: #6E2611;
+      --line: #262C38;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font: 16px/1.55 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  }
+  main { max-width: 760px; margin: 0 auto; padding: 32px 16px 48px; }
+  .hero {
+    background: linear-gradient(135deg, var(--hero-a), var(--hero-b));
+    color: #fff;
+    border-radius: 28px;
+    padding: 36px 28px;
+    text-align: center;
+  }
+  .hero img { width: 96px; height: 96px; border-radius: 22px; box-shadow: 0 8px 24px rgba(0,0,0,.25); }
+  .hero h1 { margin: 18px 0 6px; font-size: 32px; letter-spacing: -0.5px; }
+  .hero p { margin: 0 auto; max-width: 520px; opacity: .92; font-size: 17px; }
+  .stores { display: flex; flex-wrap: wrap; gap: 12px; justify-content: center; margin-top: 24px; }
+  .store {
+    display: inline-flex; align-items: center; justify-content: center;
+    min-width: 190px; padding: 12px 20px; border-radius: 14px;
+    font-weight: 600; text-decoration: none;
+  }
+  .store.live { background: #fff; color: #12161F; }
+  .store.soon { background: rgba(255,255,255,.2); color: #fff; }
+  h2 { font-size: 20px; margin: 36px 0 12px; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 12px; }
+  .card { background: var(--card); border: 1px solid var(--line); border-radius: 18px; padding: 18px; }
+  .card h3 { margin: 0 0 4px; font-size: 16px; }
+  .card p { margin: 0; color: var(--muted); font-size: 15px; }
+  .apps { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 12px; }
+  .app { display: flex; gap: 14px; align-items: center; color: inherit; text-decoration: none; }
+  .app img { width: 52px; height: 52px; border-radius: 12px; flex: none; }
+  .app:hover h3 { color: var(--primary); }
+  .links { display: flex; flex-wrap: wrap; gap: 8px 20px; }
+  .links a { color: var(--primary); font-weight: 600; text-decoration: none; }
+  .links a:hover { text-decoration: underline; }
+  footer { margin-top: 36px; padding-top: 20px; border-top: 1px solid var(--line); color: var(--muted); font-size: 14px; }
+</style>
+</head>
+<body>
+<main>
+  <section class="hero">
+    <img src="icon.png" alt="Baby PlayBook app icon">
+    <h1>Baby PlayBook</h1>
+    <p>You are the best toy your baby has. See exactly what to play together, today and every month until age two.</p>
+    <div class="stores">
+      <span class="store soon">Google Play — coming soon</span>
+      <span class="store soon">App Store — coming soon</span>
+    </div>
+  </section>
+
+  <h2>What's inside</h2>
+  <div class="grid">
+    <div class="card"><h3>143 short games</h3><p>From birth to age two, each with clear steps and the reason it works, plus safety notes where they matter.</p></div>
+    <div class="card"><h3>Matched to your baby</h3><p>Games follow your baby's age and what they can already do. Born early? They count from the due date.</p></div>
+    <div class="card"><h3>Fits the moment</h3><p>Filter for calm or active, on the floor, in your arms, or with nothing but you.</p></div>
+    <div class="card"><h3>Stage by stage</h3><p>What is new at each age, when to play, and what is worth mentioning to your paediatrician.</p></div>
+    <div class="card"><h3>Sources you can open</h3><p>Every game links to its sources, and milestone ages follow the CDC's 2022 checklists.</p></div>
+    <div class="card"><h3>Private and offline</h3><p>No account, no ads, no tracking. What you enter stays on your device. In Azerbaijani, English and Russian.</p></div>
+  </div>
+
+  <h2>More apps from AzCrew</h2>
+  <div class="apps">
+    <a class="card app" href="../"><img src="../icon.png" alt=""><div><h3>DYP Imtahan</h3><p>Everything you need to pass Azerbaijan's driving theory exam.</p></div></a>
+    <a class="card app" href="../weekly/home.html"><img src="../weekly/icon.png" alt=""><div><h3>Weekly</h3><p>Your whole week on one calm screen, with reminders.</p></div></a>
+    <a class="card app" href="../soz-oyunu/home.html"><img src="../soz-oyunu/icon.png" alt=""><div><h3>Söz oyunu</h3><p>Six word games in Azerbaijani, with a new word every day.</p></div></a>
+  </div>
+
+  <h2>Help</h2>
+  <div class="links">
+    <a href="./">Support</a>
+    <a href="privacy.html">Privacy policy</a>
+    <a href="mailto:aliakhundzade@gmail.com">aliakhundzade@gmail.com</a>
+  </div>
+
+  <footer>
+    © 2026 AzCrew. Baby PlayBook is a play guide, not medical advice.
+  </footer>
+</main>
+</body>
+</html>
