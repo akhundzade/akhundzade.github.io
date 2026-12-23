@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SheetScan — scan sheet music, edit it and play it</title>
+<meta name="description" content="SheetScan turns printed piano sheet music into notes you can edit, hear, practise and perform, all on your tablet or phone.">
+<link rel="icon" href="icon.png">
+<link rel="apple-touch-icon" href="icon.png">
+<style>
+  :root {
+    --bg: #F4F6FA;
+    --card: #FFFFFF;
+    --text: #12161F;
+    --muted: #5A6475;
+    --primary: #C23B3F;
+    --hero-a: #2B2F3D;
+    --hero-b: #14161D;
+    --line: #E3E8F0;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #0E1117;
+      --card: #171B24;
+      --text: #EEF1F6;
+      --muted: #9AA4B5;
+      --primary: #FF9A94;
+      --hero-a: #2B2F3D;
+      --hero-b: #14161D;
+      --line: #262C38;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font: 16px/1.55 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  }
+  main { max-width: 760px; margin: 0 auto; padding: 32px 16px 48px; }
+  .hero {
+    background: linear-gradient(135deg, var(--hero-a), var(--hero-b));
+    color: #fff;
+    border-radius: 28px;
+    padding: 36px 28px;
+    text-align: center;
+  }
+  .hero img { width: 96px; height: 96px; border-radius: 22px; box-shadow: 0 8px 24px rgba(0,0,0,.25); }
+  .hero h1 { margin: 18px 0 6px; font-size: 32px; letter-spacing: -0.5px; }
+  .hero p { margin: 0 auto; max-width: 520px; opacity: .92; font-size: 17px; }
+  .stores { display: flex; flex-wrap: wrap; gap: 12px; justify-content: center; margin-top: 24px; }
+  .store {
+    display: inline-flex; align-items: center; justify-content: center;
+    min-width: 190px; padding: 12px 20px; border-radius: 14px;
+    font-weight: 600; text-decoration: none;
+  }
+  .store.live { background: #fff; color: #12161F; }
+  .store.soon { background: rgba(255,255,255,.2); color: #fff; }
+  h2 { font-size: 20px; margin: 36px 0 12px; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 12px; }
+  .card { background: var(--card); border: 1px solid var(--line); border-radius: 18px; padding: 18px; }
+  .card h3 { margin: 0 0 4px; font-size: 16px; }
+  .card p { margin: 0; color: var(--muted); font-size: 15px; }
+  .apps { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 12px; }
+  .app { display: flex; gap: 14px; align-items: center; color: inherit; text-decoration: none; }
+  .app img { width: 52px; height: 52px; border-radius: 12px; flex: none; }
+  .app:hover h3 { color: var(--primary); }
+  .links { display: flex; flex-wrap: wrap; gap: 8px 20px; }
+  .links a { color: var(--primary); font-weight: 600; text-decoration: none; }
+  .links a:hover { text-decoration: underline; }
+  footer { margin-top: 36px; padding-top: 20px; border-top: 1px solid var(--line); color: var(--muted); font-size: 14px; }
+</style>
+</head>
+<body>
+<main>
+  <section class="hero">
+    <img src="icon.png" alt="SheetScan app icon">
+    <h1>SheetScan</h1>
+    <p>Point your camera at printed sheet music and get notes you can edit, hear and practise.</p>
+    <div class="stores">
+      <span class="store soon">Google Play — coming soon</span>
+      <span class="store soon">App Store — coming soon</span>
+    </div>
+  </section>
+
+  <h2>What's inside</h2>
+  <div class="grid">
+    <div class="card"><h3>Scan a page</h3><p>Photograph printed piano music or open a PDF. The notes are read on your device, ready to edit.</p></div>
+    <div class="card"><h3>Hear it</h3><p>A sampled grand piano plays your score with its dynamics, pedal and repeats, at any speed.</p></div>
+    <div class="card"><h3>Edit like typing</h3><p>Tap the staff, type on the piano, and see exactly where the next note goes.</p></div>
+    <div class="card"><h3>Practise</h3><p>Loop a passage, play one hand, or watch notes fall onto the keys and play them on your own piano.</p></div>
+    <div class="card"><h3>Perform</h3><p>Full-screen pages and setlists, turned by a tap, a pedal, a wink or a nod.</p></div>
+    <div class="card"><h3>Private and offline</h3><p>No account, no ads. Your scores, photos and recordings stay on your device.</p></div>
+  </div>
+
+  <h2>More apps from AzCrew</h2>
+  <div class="apps">
+    <a class="card app" href="../"><img src="../icon.png" alt=""><div><h3>DYP Imtahan</h3><p>Everything you need to pass Azerbaijan's driving theory exam.</p></div></a>
+    <a class="card app" href="../babyplaybook/home.html"><img src="../babyplaybook/icon.png" alt=""><div><h3>Baby PlayBook</h3><p>Short games to play with your baby, from birth to age two.</p></div></a>
+    <a class="card app" href="../weekly/home.html"><img src="../weekly/icon.png" alt=""><div><h3>Weekly</h3><p>Your whole week on one calm screen, with reminders.</p></div></a>
+  </div>
+
+  <h2>Help</h2>
+  <div class="links">
+    <a href="./">Support</a>
+    <a href="privacy.html">Privacy policy</a>
+    <a href="mailto:aliakhundzade@gmail.com">aliakhundzade@gmail.com</a>
+  </div>
+
+  <footer>
+    © 2026 AzCrew
+  </footer>
+</main>
+</body>
+</html>
